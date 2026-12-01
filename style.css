@@ -805,3 +805,16 @@ img{height:auto}
 /* how-it-works steps: no card box or shadow, just the text with the accent line */
 .how-steps li,.how-steps li:hover{box-shadow:none;background:none}
 .how-steps li:hover{transform:none}
+
+/* House artwork sections */
+.zg-sec{position:relative;padding:clamp(3.5rem,8vw,6rem) var(--pad);overflow:hidden;color:#f2f2f3;background:radial-gradient(70% 90% at 50% 55%,rgba(223,185,123,.13),transparent 70%),linear-gradient(#070605,#0c0a07);border-top:1px solid #2b2417;border-bottom:1px solid #2b2417}
+.zg-sec .tl{position:static;margin-bottom:2rem;color:#9a9aa3}
+.zg-sec h2{font:800 clamp(2rem,4.6vw,3.6rem)/1 var(--disp);font-stretch:75%;text-transform:uppercase;letter-spacing:-.02em;margin:0 0 .6rem;color:#f2f2f3}
+.zg-sec p.lead{color:#9a9aa3;max-width:34rem;margin:0 0 2.2rem;font-size:.95rem;line-height:1.6}
+.zg-art{display:flex;align-items:flex-end;gap:clamp(.5rem,2vw,2rem);width:100%;max-width:1240px;margin:0 auto}
+.zg-art svg{height:auto;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55))}
+.zg-art .zg-house{flex:0 0 60.7%;width:60.7%}
+.zg-art .zg-sign{flex:1 1 0;min-width:0;width:100%}
+@media(max-width:700px){.zg-art{flex-direction:column;align-items:center;gap:1.4rem}.zg-art .zg-house{flex:none;width:100%}.zg-art .zg-sign{flex:none;width:78%}}
+:root[dir="rtl"] .zg-sec .tl,:root[dir="rtl"] .zg-sec h2,:root[dir="rtl"] .zg-sec p.lead{text-align:right}
+:root[dir="rtl"] .zg-art{direction:ltr}

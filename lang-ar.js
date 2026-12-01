@@ -1,5 +1,9 @@
 /* Arabic translations. English is the default text in index.html; script.js swaps it for these when the visitor picks Arabic. */
 window.AR_DICT={
+"[001B] AT A GLANCE": "[001B] نظرة سريعة",
+"BY THE NUMBERS": "بالأرقام",
+"Built like a house": "مبني زي البيت",
+"Real estate, roofing, IT support and business studies, in one picture.": "العقارات والأسقف والدعم التقني ودراسة نظم المعلومات في صورة واحدة.",
 "Home": "الرئيسية",
 "Skills": "المهارات",
 "Experience": "الخبرة",
