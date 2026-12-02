@@ -156,8 +156,9 @@ window.AR_DICT={
 "Remote": "عن بُعد",
 "April 2024 – October 2024": "أبريل 2024 – أكتوبر 2024",
 "[005] PROJECTS": "[005] المشاريع",
-"23 PROJECTS": "23 مشروعاً",
+"24 PROJECTS": "24 مشروعاً",
 "[23] PROJECT 23": "[23] المشروع 23",
+"[24] PROJECT 24": "[24] المشروع 24",
 "A CRM and appointment scheduler for roofing leads. Keep every lead in one place and book inspections and estimates on a weekly schedule.": "نظام CRM وجدولة مواعيد لعملاء أعمال الأسقف المحتملين. اجمع كل عميل في مكان واحد واحجز المعاينات وعروض الأسعار على جدول أسبوعي.",
 "Links the lead list to a weekly schedule, so a slot can't be booked twice and every follow-up stays visible.": "يربط قائمة العملاء بجدول أسبوعي، فلا يُحجز الموعد مرتين وتظل كل متابعة ظاهرة.",
 "Dashboard with booked appointments, follow-ups due, jobs won, pipeline and roof condition": "لوحة تعرض المواعيد المحجوزة والمتابعات المستحقة والصفقات المكسوبة ومراحل المبيعات وحالة الأسقف",
@@ -347,6 +348,12 @@ window.AR_DICT={
 "Category picker to filter the list": "منتقي فئات لتصفية القائمة",
 "Light and dark theme that remembers your choice": "ثيم فاتح وداكن يتذكر اختيارك",
 "[22] PROJECT 22": "[22] المشروع 22",
+"A bilingual directory of 1,808 AI tools in 86 categories, with a clear explanation and price label for every tool, so you can find and compare the right one fast.": "دليل ثنائي اللغة لـ 1,808 أداة ذكاء اصطناعي في 86 تصنيفاً، مع شرح واضح وتصنيف سعر لكل أداة، لتجد الأداة المناسبة وتقارنها بسرعة.",
+"Turns a huge, messy list of AI tools into a short path: say what you want to do, see the best matches, and check free alternatives before paying.": "يحوّل قائمة أدوات الذكاء الاصطناعي الضخمة والمبعثرة إلى مسار قصير: تقول ماذا تريد أن تفعل، فترى أفضل الأدوات، وتراجع البدائل المجانية قبل أن تدفع.",
+"1,808 tools in 86 categories, each with an explanation, start steps and a price label": "1,808 أداة في 86 تصنيفاً، لكل أداة شرح وخطوات بداية وتصنيف سعر",
+"A \"find your tool\" picker by goal and budget, plus featured tools and a Top 10": "أداة \"اختر أداتك\" حسب الهدف والميزانية، مع أدوات مميزة وأفضل 10",
+"Compare up to 3 tools, find free alternatives, and save favorites on your device": "قارن بين 3 أدوات، وابحث عن بدائل مجانية، واحفظ المفضلة على جهازك",
+"Quick search with Ctrl+K, voice search, filters and an FAQ": "بحث سريع بـ Ctrl+K، وبحث صوتي، وفلاتر، وأسئلة شائعة",
 "Converts between world currencies using daily indicative rates from ExchangeRate-API.": "يحوّل بين عملات العالم باستخدام أسعار يومية استرشادية من ExchangeRate-API.",
 "Converts between world currencies instantly with daily rates, and remembers your last pair.": "يحوّل بين عملات العالم فوراً بأسعار يومية، ويتذكر آخر زوج اخترته.",
 "Searchable currency picker with a Most used list, in English and Arabic": "منتقي عملات قابل للبحث مع قائمة الأكثر استخداماً، بالإنجليزية والعربية",
@@ -390,4 +397,4 @@ window.AR_DICT={
 window.AR_ATTR={"Previous project": "المشروع السابق", "Next project": "المشروع التالي", "Pause slideshow": "إيقاف العرض التلقائي", "Play slideshow": "تشغيل العرض التلقائي", "Filter projects by category": "تصفية المشاريع حسب الفئة", "Projects carousel": "عرض المشاريع", "Open the source code on GitHub": "فتح الكود المصدري على GitHub", "Switch between dark and light theme": "التبديل بين الوضع الداكن والفاتح", "Open menu": "فتح القائمة", "Close preview": "إغلاق المعاينة", "Certificate preview": "معاينة الشهادة", "Zeyad Gaber, back to top": "زياد جابر، العودة للأعلى", "Back to top": "العودة للأعلى", "Search the portfolio": "ابحث في الموقع"};
 window.AR_WORDS=["فني ⁦IT⁩", "مطور ويب ⁦Front-End⁩", "⁦Cold Caller⁩ عقارات", "مسؤول توظيف", "طالب نظم معلومات", "ممثل صوتي"];
 window.AR_TITLE="زياد جابر – فني ⁦IT⁩ · مطوّر واجهات أمامية · ⁦Cold Caller⁩ عقارات";
-window.AR_DESC="الموقع الشخصي لزياد جابر: فني ⁦IT⁩ ومطوّر واجهات أمامية وCold Caller عقارات من مصر. 23 مشروعاً حياً وخبرة عملية في الدعم الفني و20 شهادة.";
+window.AR_DESC="الموقع الشخصي لزياد جابر: فني ⁦IT⁩ ومطوّر واجهات أمامية وCold Caller عقارات من مصر. 24 مشروعاً حياً وخبرة عملية في الدعم الفني و20 شهادة.";
