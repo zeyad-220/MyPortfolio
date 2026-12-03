@@ -156,9 +156,18 @@ window.AR_DICT={
 "Remote": "عن بُعد",
 "April 2024 – October 2024": "أبريل 2024 – أكتوبر 2024",
 "[005] PROJECTS": "[005] المشاريع",
-"24 PROJECTS": "24 مشروعاً",
+"25 PROJECTS": "25 مشروعاً",
 "[23] PROJECT 23": "[23] المشروع 23",
 "[24] PROJECT 24": "[24] المشروع 24",
+"[25] PROJECT 25": "[25] المشروع 25",
+"An English shadowing studio that runs in the browser. Pick a real video, copy the speaker line by line, record yourself and see how close you sound. No login and no server.": "استوديو شادوينج للإنجليزي بيشتغل في المتصفح. اختار فيديو حقيقي، قلّد المتحدث سطر بسطر، سجّل صوتك وشوف قربت منه قد إيه. من غير تسجيل دخول ومن غير سيرفر.",
+"Turns real English videos into a daily speaking routine: listen, repeat, get a score, and track your progress.": "يحوّل فيديوهات إنجليزي حقيقية لروتين كلام يومي: اسمع، كرر، خد سكور، وتابع تقدمك.",
+"757 real videos from 11 English channels, with timed captions and levels from A1 to C2": "757 فيديو حقيقي من 11 قناة إنجليزي، بترجمة متزامنة ومستويات من A1 لـ C2",
+"Studio: practise line by line, loop and slow down each line, record your take and get a word-based score": "Studio: تمرّن سطر بسطر، كرر وبطّئ كل سطر، سجّل محاولتك وخد سكور على الكلمات",
+"Speech recognition that runs on your device (Whisper, about 43 MB, saved after the first take)": "التعرف على الكلام بيشتغل على جهازك (Whisper، حوالي 43 ميجا، بيتحفظ بعد أول محاولة)",
+"Learn has seven sections: Today, Phrases, Words, Grammar, Speaking, Interview and Resources": "Learn فيه سبعة أقسام: Today وPhrases وWords وGrammar وSpeaking وInterview وResources",
+"Saved lines, a daily goal with streaks, and a Progress page with a check that all site files loaded": "سطور محفوظة، هدف يومي بسلاسل أيام، وصفحة Progress فيها فحص إن كل ملفات الموقع اتحملت",
+"Shadowly (English Shadowing Studio)": "Shadowly (استوديو الشادوينج للإنجليزي)",
 "A CRM and appointment scheduler for roofing leads. Keep every lead in one place and book inspections and estimates on a weekly schedule.": "نظام CRM وجدولة مواعيد لعملاء أعمال الأسقف المحتملين. اجمع كل عميل في مكان واحد واحجز المعاينات وعروض الأسعار على جدول أسبوعي.",
 "Links the lead list to a weekly schedule, so a slot can't be booked twice and every follow-up stays visible.": "يربط قائمة العملاء بجدول أسبوعي، فلا يُحجز الموعد مرتين وتظل كل متابعة ظاهرة.",
 "Dashboard with booked appointments, follow-ups due, jobs won, pipeline and roof condition": "لوحة تعرض المواعيد المحجوزة والمتابعات المستحقة والصفقات المكسوبة ومراحل المبيعات وحالة الأسقف",
@@ -376,6 +385,7 @@ window.AR_DICT={
 "Tools & daily life": "أدوات وحياة يومية",
 "Sports": "رياضة",
 "Games": "ألعاب",
+"Languages": "لغات",
 "Show all projects": "اعرض كل المشاريع",
 "Source code": "الكود المصدري",
 "Back to slider": "رجوع للسلايدر",
@@ -397,4 +407,4 @@ window.AR_DICT={
 window.AR_ATTR={"Previous project": "المشروع السابق", "Next project": "المشروع التالي", "Pause slideshow": "إيقاف العرض التلقائي", "Play slideshow": "تشغيل العرض التلقائي", "Filter projects by category": "تصفية المشاريع حسب الفئة", "Projects carousel": "عرض المشاريع", "Open the source code on GitHub": "فتح الكود المصدري على GitHub", "Switch between dark and light theme": "التبديل بين الوضع الداكن والفاتح", "Open menu": "فتح القائمة", "Close preview": "إغلاق المعاينة", "Certificate preview": "معاينة الشهادة", "Zeyad Gaber, back to top": "زياد جابر، العودة للأعلى", "Back to top": "العودة للأعلى", "Search the portfolio": "ابحث في الموقع"};
 window.AR_WORDS=["فني ⁦IT⁩", "مطور ويب ⁦Front-End⁩", "⁦Cold Caller⁩ عقارات", "مسؤول توظيف", "طالب نظم معلومات", "ممثل صوتي"];
 window.AR_TITLE="زياد جابر – فني ⁦IT⁩ · مطوّر واجهات أمامية · ⁦Cold Caller⁩ عقارات";
-window.AR_DESC="الموقع الشخصي لزياد جابر: فني ⁦IT⁩ ومطوّر واجهات أمامية وCold Caller عقارات من مصر. 24 مشروعاً حياً وخبرة عملية في الدعم الفني و20 شهادة.";
+window.AR_DESC="الموقع الشخصي لزياد جابر: فني ⁦IT⁩ ومطوّر واجهات أمامية وCold Caller عقارات من مصر. 25 مشروعاً حياً وخبرة عملية في الدعم الفني و20 شهادة.";
